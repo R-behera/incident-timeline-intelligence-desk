@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Collaborative forensic timeline analysis",
+    "nameWithOwner": "google/timesketch",
+    "stargazerCount": 3311,
+    "updatedAt": "2026-04-22T09:18:18Z",
+    "url": "https://github.com/google/timesketch"
+  },
+  "issues": [
+    {
+      "number": 3788,
+      "title": "Event context search should have a way to \"take you\" to the event, instead of the first page of the time range around that event",
+      "url": "https://github.com/google/timesketch/issues/3788"
+    },
+    {
+      "number": 3782,
+      "title": "Resolve inline TODOs: missing analyzer tests and datafinder date validation",
+      "url": "https://github.com/google/timesketch/issues/3782"
+    },
+    {
+      "number": 3765,
+      "title": "Sunset the searchtemplate endpoint",
+      "url": "https://github.com/google/timesketch/issues/3765"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 3794,
+      "title": "build(deps): bump axios from 0.29.0 to 0.31.1 in /timesketch/frontend in the npm_and_yarn group across 1 directory",
+      "url": "https://github.com/google/timesketch/pull/3794"
+    },
+    {
+      "number": 3793,
+      "title": "fix(sigma): add ownership authorization check to PUT and DELETE",
+      "url": "https://github.com/google/timesketch/pull/3793"
+    },
+    {
+      "number": 3791,
+      "title": "build(deps): bump the npm_and_yarn group across 1 directory with 2 updates",
+      "url": "https://github.com/google/timesketch/pull/3791"
+    }
+  ]
+}
